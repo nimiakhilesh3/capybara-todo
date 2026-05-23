@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Capybara To-Do 🌸</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="wrap">
+  <h1>My To-Do List 🌸</h1>
+  <p class="subtitle">Make the capybara happy — complete your tasks!</p>
+
+  <div class="meter-card">
+    <div class="capy-row">
+      <span class="capy" id="capy">🦫</span>
+      <div class="meter-info">
+        <div class="meter-label">Capybara Happiness</div>
+        <div class="bar-track">
+          <div class="bar-fill" id="bar"></div>
+        </div>
+        <div class="mood-text" id="mood">Add some tasks to get started~</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="input-row">
+    <input type="text" id="taskInput" placeholder="What do you need to do?" maxlength="80" />
+    <button class="add-btn" onclick="addTask()">+ Add</button>
+  </div>
+
+  <div class="task-list" id="taskList">
+    <div class="empty" id="emptyMsg">No tasks yet. Add one above! 🌷</div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
